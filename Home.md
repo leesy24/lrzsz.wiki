@@ -1,6 +1,5 @@
 Welcome to the lrzsz wiki!
-`
-~$ mkdir lrzsz;cd lrzsz
+> ~$ mkdir lrzsz;cd lrzsz
 ~$ apt-get source lrzsz
 ~$ sudo apt-get build-dep lrzsz
 ~$ cd lrzsz-0.12.21/
@@ -17,4 +16,3 @@ Welcome to the lrzsz wiki!
 ~$ make
 ~$ arm-linux-strip src/lrz
 ~$ arm-linux-strip src/lsz
-`
