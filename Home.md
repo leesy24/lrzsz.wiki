@@ -1,5 +1,6 @@
 Welcome to the lrzsz wiki!
 
+On 32bit linux
     mkdir lrzsz;cd lrzsz
     apt-get source lrzsz
     sudo apt-get build-dep lrzsz
